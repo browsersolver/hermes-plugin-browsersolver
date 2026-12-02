@@ -1,5 +1,5 @@
 name: browsersolver
-version: 1.0.0
+version: 1.0.1
 description: "Fetch web pages behind Cloudflare, DataDome and similar protections for the built-in web_extract tool, through the BrowserSolver web unlocker API."
 author: BrowserSolver
 license: MIT
